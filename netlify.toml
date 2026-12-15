@@ -1,0 +1,15 @@
+# Netlify config for the React frontend (this file overrides the Netlify UI build settings)
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  VITE_API_URL = "https://inventory-order-management-backend-7crv.onrender.com"
+
+# React Router: send every route (/products, /orders, ...) to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

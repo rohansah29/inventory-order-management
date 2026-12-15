@@ -2,6 +2,13 @@
 
 A warehouse inventory and order management app built with the MERN stack.
 
+**Live demo**
+- Frontend: https://inventory-order-management-fd.netlify.app
+- Backend API: https://inventory-order-management-backend-7crv.onrender.com
+- Demo login: `admin@inventory.com` / `admin123` (admin) · `employee@inventory.com` / `employee123` (employee)
+
+> The backend is on Render's free plan and sleeps after 15 minutes idle, so the first request can take 30–50 seconds.
+
 - **Backend:** Node.js, Express, MongoDB (Mongoose), JWT, bcryptjs
 - **Frontend:** React (Vite), Redux + redux-thunk, React Router, axios, plain CSS
 
