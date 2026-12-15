@@ -1,0 +1,33 @@
+.row-low {
+  background: #fff7f7;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.bulk-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.file-btn {
+  margin: 0;
+  font-weight: 500;
+}
+
+.file-btn input {
+  display: none;
+}
+
+.csv-input {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+  resize: vertical;
+}
+
+.error-box li {
+  margin-bottom: 2px;
+}
